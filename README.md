@@ -212,6 +212,14 @@
 <br/>
 
 <div align="center">
+<img src="koi/koi.gif" width="256" alt="Arya's GitHub Koi" />
+<br/>
+<sub>Daily koi grown from public GitHub activity via <a href="https://github.com/marketplace/actions/git-profile-koi">git-profile-koi</a></sub>
+</div>
+
+<br/>
+
+<div align="center">
 <img src="assets/footer.webp" width="100%" alt="Thanks for stopping by. Arya smiles next to a rotating low-poly globe with a satellite and orbiting data packets" />
 <sub>3D scenes and device mockups are made with three.js and rendered frame by frame. Source: <a href="assets/src">assets/src</a></sub>
 </div>
